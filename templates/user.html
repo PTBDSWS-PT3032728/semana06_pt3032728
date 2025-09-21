@@ -1,18 +1,9 @@
-{% extends 'base.html' %}
+{% extends "base.html" %}
+
+{% block title %}Flasky{% endblock %}
+
 {% block page_content %}
-  {% if nome, prontuario, instituicao %}
-    <br>
-    <h1>Olá, {{nome}}!</h1>
-    <hr>
-    <h2>Prontuário: {{prontuario}}</h2>
-    <h2>Instituição: {{instituicao}}</h2>
-  {% elif nome %}
-    <br>
-    <h1>Olá, {{nome}}!</h1>
-    <hr>
-  {% else %}
-    <br>
-    <h1>Olá, estranho!</h1>
-    <hr>
-  {% endif %}
+<div class="page-header">
+    <h1>Hello, {{ name }}!</h1>
+</div>
 {% endblock %}
